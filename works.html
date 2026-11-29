@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الأعمال — Nexus</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a class="logo" href="index.html">NEX<span>US</span></a><ul class="nav-links"><li><a href="index.html">الرئيسية</a></li><li><a href="services.html">الخدمات</a></li><li><a href="about.html">من نحن</a></li><li><a href="works.html" class=active>الأعمال</a></li><li><a href="contact.html" class="nav-cta">تواصل معنا</a></li></ul></nav><section class="page-hero"><h1>أعمالنا</h1><p>نماذج من مشاريع نفذناها لعملائنا في مجالات مختلفة.</p></section><div class="divider"></div><section class="wrap"><div class="filters"><button data-f="all" class=on>الكل</button><button data-f="web">ويب</button><button data-f="app">موبايل</button><button data-f="mkt">تسويق</button></div><div class="works"><div class="work" data-c="web"><div class="thumb" style="background:linear-gradient(135deg,#0F6E56,#0a3d30)"><i class="ti ti-shopping-cart" aria-hidden="true"></i></div><div class="work-body"><span class="tag">ويب</span><h3>متجر إلكتروني</h3><p>متجر أزياء بنظام دفع متكامل</p></div></div><div class="work" data-c="app"><div class="thumb" style="background:linear-gradient(135deg,#1D9E75,#134e4a)"><i class="ti ti-motorbike" aria-hidden="true"></i></div><div class="work-body"><span class="tag">موبايل</span><h3>تطبيق توصيل</h3><p>تطبيق طلبات لمطاعم محلية</p></div></div><div class="work" data-c="web"><div class="thumb" style="background:linear-gradient(135deg,#2c5364,#0f2027)"><i class="ti ti-school" aria-hidden="true"></i></div><div class="work-body"><span class="tag">ويب</span><h3>منصة تعليمية</h3><p>دورات أونلاين بلوحة تحكم للمدرّسين</p></div></div><div class="work" data-c="mkt"><div class="thumb" style="background:linear-gradient(135deg,#3a6073,#16222a)"><i class="ti ti-speakerphone" aria-hidden="true"></i></div><div class="work-body"><span class="tag">تسويق</span><h3>حملة إطلاق</h3><p>حملة تسويق رقمي لشركة عقارات</p></div></div><div class="work" data-c="app"><div class="thumb" style="background:linear-gradient(135deg,#0F6E56,#1a1a1a)"><i class="ti ti-calendar-event" aria-hidden="true"></i></div><div class="work-body"><span class="tag">موبايل</span><h3>تطبيق حجوزات</h3><p>حجز مواعيد لعيادات طبية</p></div></div><div class="work" data-c="web"><div class="thumb" style="background:linear-gradient(135deg,#334155,#0f172a)"><i class="ti ti-building" aria-hidden="true"></i></div><div class="work-body"><span class="tag">ويب</span><h3>موقع شركة</h3><p>موقع تعريفي لشركة مقاولات</p></div></div></div></section><div class="cta-section"><div class="cta-text"><h2>جاهز تبدأ مشروعك؟</h2><p>تواصل معنا اليوم واحصل على استشارة مجانية لمشروعك.</p></div><a class="btn-primary" href="contact.html" style="white-space:nowrap;flex-shrink:0">احجز استشارة مجانية ←</a></div><footer><a class="footer-logo" href="index.html" style="text-decoration:none">NEX<span>US</span></a><ul class="footer-links"><li><a href="services.html">الخدمات</a></li><li><a href="works.html">الأعمال</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html">تواصل معنا</a></li></ul><p class="footer-copy">© 2026 Nexus. جميع الحقوق محفوظة.</p></footer><script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f));});
+</script>
+<script src="morph.js"></script>
+</body>
+</html>
