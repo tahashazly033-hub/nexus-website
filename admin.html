@@ -87,6 +87,11 @@ function render(){
     const m = document.createElement("div"); m.className = "meta";
     m.textContent = [o.email, o.phone, o.service].filter(Boolean).join(" • ");
     const msg = document.createElement("div"); msg.className = "msg"; msg.textContent = o.message || "";
+    const ex = document.createElement("div"); ex.className = "meta";
+    if(o.extra && typeof o.extra === "object"){
+      ex.textContent = Object.entries(o.extra).filter(([k,v]) => v).map(([k,v]) => k + ": " + v).join("\n");
+      ex.style.whiteSpace = "pre-wrap";
+    }
     const acts = document.createElement("div"); acts.className = "acts";
     const sel = document.createElement("select");
     Object.entries(LABELS).forEach(([k,v]) => { const op = new Option(v,k); op.selected = k===o.status; sel.add(op); });
@@ -94,7 +99,7 @@ function render(){
     const del = document.createElement("button"); del.className = "del"; del.textContent = "حذف";
     del.onclick = async () => { if(confirm("حذف الطلب؟")) await sb.from("orders").delete().eq("id", o.id); };
     acts.append(sel, del);
-    d.append(top, m, msg, acts); list.append(d);
+    d.append(top, m, msg, ex, acts); list.append(d);
   });
 }
 
